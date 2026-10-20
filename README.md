@@ -1,68 +1,73 @@
-# 🇨🇭 CED-Umm-AL-Mashari | Racine Maîtresse de l'Écosystème CED HalalTech™
+# 🏛️ CED-Umm-AL-Mashari
 
-> *"L'ordre est la moitié de la foi."* | Wasatiyyah (Juste Milieu) dans chaque octet, chaque ligne de code, chaque couleur.
+> Racine Maîtresse de l'écosystème CED HalalTech™
+> 🇨🇭 Genève · 🕌 Wasatiyyah (Juste Milieu) · 🔒 Souveraineté numérique
 
-Bienvenue sur le dépôt racine. Ce projet ne contient pas de code applicatif, mais **l'Architecture Globale, la Constitution Éthique et la Carte de Navigation** de tout l'écosystème. C'est ici que réside l'âme du projet avant même la première ligne de code technique.
+**La constitution est le code. Le code est la constitution.**
 
----
-
-## 🏳️ 0. NIYYAH & CONSTITUTION (Priorité Absolue)
-
-Avant toute contribution, chaque membre doit lire et accepter ces fondements.
-
-| Document | Lien | Couleur | Statut |
-| :--- | :--- | :---: | :---: |
-| **Manifeste Wasatiyyah** | [`00_CONSTITUTION_ETIQUE/MANIFESTE_WASATIYYAH.md`](./00_CONSTITUTION_ETIQUE/MANIFESTE_WASATIYYAH.md) | 🏳️ | ✅ Actif |
-| **Niyyah Globale** | [`00_CONSTITUTION_ETIQUE/NIYYAH_GLOBALE.md`](./00_CONSTITUTION_ETIQUE/NIYYAH_GLOBALE.md) | 🏳️ | ✅ Actif |
-| **Charte Couleur Souveraine** | [`01_IDENTITE_OFFICIELLE/CHARTE_COULEUR_SOUMAINE.md`](./01_IDENTITE_OFFICIELLE/CHARTE_COULEUR_SOUMAINE.md) | 🎨 | ✅ Actif |
+> *"L'ordre est la moitié de la foi."*
 
 ---
 
-## 🗺️ 1. NAVIGATION DE L'ÉCOSYSTÈME (Les 4 Pôles)
+## 📜 Les 6 Piliers
 
-L'écosystème est divisé en organisations GitHub spécialisées, interconnectées par cette constitution.
-
-| Pôle | Organisation GitHub | Mission | Couleur |
-| :--- | :--- | :--- | :---: |
-| 👑 **Direction & Stratégie** | **PrettyhowQ** (Ce dépôt) | Architecture Globale, Gouvernance, Vision. | 🏳️ Beige |
-| 🛡️ **Technique & Infra** | **SwissYakoubiDev** | Cœur bancaire, IA Locale, DevOps, Sécurité. | 🟦 Bleu Marine |
-| 🤝 **Communauté & Éducation** | **Club Empreinte Digitale** | Formation (41k+ étudiants), Solidarité. | 🟦 Turquoise |
-| 🌱 **Innovation & R&D** | **EuriaHub-CED** | Incubation, IA Éthique (Ollama), Futur. | 🟪 Violet |
-| 🎓 **Recherche & Éthique** | **YakoubiYamina-Institute** | Fiqh Technologique, Certification. | 🟧 Orange |
-
----
-
-## 📂 2. STRUCTURE DES 6 PILIERS FONDATEURS
-
-Cette structure est répliquée identiquement sur GitHub, kDrive et dans la documentation interne.
-
-| Pilier | Dossier | Couleur | Contenu Clé |
-| :---: | :--- | :---: | :--- |
-| **00** | [`00_CONSTITUTION_ETIQUE`](./00_CONSTITUTION_ETIQUE) | 🏳️ Beige | Manifestes, Niyyah, Lois éthiques. |
-| **01** | [`01_IDENTITE_OFFICIELLE`](./01_IDENTITE_OFFICIELLE) | 🎨 Beige/Or | Logos, Charte Graphique, Templates. |
-| **02** | [`02_INFRASTRUCTURE_SOUMAINE`](./02_INFRASTRUCTURE_SOUMAINE) | 🟦 Bleu Marine | Architecture Verte, Infomaniak, Docker. |
-| **03** | [`03_FINANCE_HALAL`](./03_FINANCE_HALAL) | 🟩 Vert | Constitution Financière, Zakat, Conformité. |
-| **04** | [`04_GOUVERNANCE_ET_HUMAIN`](./04_GOUVERNANCE_ET_HUMAIN) | 🟪 Violet | Charte Shura, Rôles, Ressources Humaines. |
-| **05** | [`05_METHODOLOGIE_AGILE_ISLAMIQUE`](./05_METHODOLOGIE_AGILE_ISLAMIQUE) | ⚡ Violet | Méthode de dev, Rituels, Qualité. |
-| **06** | [`06_COMMUNICATION_ET_OUMMAH`](./06_COMMUNICATION_ET_OUMMAH) | 📢 Orange | Da'wah Tech, Ouverture, Contributeurs. |
+| # | Pilier | Dossier | Couleur |
+|---|--------|---------|---------|
+| 00-01 | Constitution & Identité | [`00_CONSTITUTION_ETIQUE/`](./00_CONSTITUTION_ETIQUE/) · [`01_IDENTITE_OFFICIELLE/`](./01_IDENTITE_OFFICIELLE/) | 🏳️ Beige |
+| 02 | Infrastructure Souveraine | [`02_INFRASTRUCTURE_SOUMAINE/`](./02_INFRASTRUCTURE_SOUMAINE/) | 🟦 Bleu Marine |
+| 03 | Finance Halal | [`03_FINANCE_HALAL/`](./03_FINANCE_HALAL/) | 🟩 Vert |
+| 04 | Gouvernance & Humain | [`04_GOUVERNANCE_ET_HUMAIN/`](./04_GOUVERNANCE_ET_HUMAIN/) | 🟪 Violet |
+| 05 | Méthodologie Agile Islamique | [`05_METHODOLOGIE_AGILE_ISLAMIQUE/`](./05_METHODOLOGIE_AGILE_ISLAMIQUE/) | 🟦 Turquoise |
+| 06 | Communication & Oummah | [`06_COMMUNICATION_ET_OUMMAH/`](./06_COMMUNICATION_ET_OUMMAH/) | 🟧 Orange |
 
 ---
 
-## 🎨 3. CHARTE COULEUR APPLIQUÉE (Standard de Code)
+## 🚀 Démarrer
 
-Chaque ligne de code, chaque nom de dossier et chaque log **doit** respecter cette charte. C'est notre signature visuelle et spirituelle.
+1. Lire le [Manifeste Wasatiyyah](./00_CONSTITUTION_ETIQUE/MANIFESTE_WASATIYYAH.md) ✅
+2. Comprendre la [Niyyah Globale](./00_CONSTITUTION_ETIQUE/NIYYAH_GLOBALE.md) ✅
+3. Consulter la [Charte Couleur](./01_IDENTITE_OFFICIELLE/CHARTE_COULEUR_SOUMAINE.md) ✅
+4. [Contribuer](./CONTRIBUTING.md)
 
-| Couleur | Code Hex | Domaine d'Application | Exemple dans le Code |
-| :--- | :---: | :--- | :--- |
-| 🏳️ **Beige** | `#F5F5DC` | Éthique, Constitution, Niyyah, Archives. | `# 🏳️ SECTION: Constitution` |
-| 🟩 **Vert** | `#2ECC40` | Finance, Stratégie, Croissance Halale. | `# 🟩 SECTION: Calcul Zakat` |
-| 🟦 **Bleu Marine** | `#001f3f` | Infrastructure, Core, DevOps, Sécurité. | `# 🟦 SECTION: Config Infomaniak` |
-| 🟦 **Turquoise** | `#39CCCC` | Éducation, Communauté, Étudiants. | `# 🟦 SECTION: Module Étudiant` |
-| 🟪 **Violet** | `#B10DC9` | IA, R&D, Innovation, Futur. | `# 🟪 SECTION: Algorithme IA Éthique` |
-| 🟧 **Orange** | `#FF851B` | Formation, Transmission, Sagesse. | `# 🟧 SECTION: Tutoriel` |
-| 🟥 **Rouge** | `#FF4136` | Légal, Urgence, Vault, Sécurité Critique. | `# 🟥 SECTION: Interdit - Ne pas toucher` |
+---
 
-**Exemple de Code Commenté (Python/JS) :**
+## 🗺️ Écosystème — Les 5 Pôles
+
+| Pôle | Organisation | Mission | Couleur |
+|------|-------------|---------|---------|
+| 👑 Direction & Stratégie | [`PrettyhowQ`](https://github.com/PrettyhowQ) | Architecture, Gouvernance, Vision | 🏳️ Beige |
+| 🛡️ Technique & Infra | [`SwissYakoubiDev`](https://github.com/SwissYakoubiDev) | Cœur bancaire, DevOps, Sécurité | 🟦 Bleu Marine |
+| 🤝 Communauté & Éducation | [`Club-Empreinte-Digitale`](https://github.com/Club-Empreinte-Digitale) | Formation, Solidarité | 🟦 Turquoise |
+| 🌱 Innovation & R&D | [`EuriaHub-CED`](https://github.com/EuriaHub-CED) | IA Éthique, Incubation | 🟪 Violet |
+| 🎓 Recherche & Éthique | [`YakoubiYamina-Institute`](https://github.com/YakoubiYamina-Institute) | Fiqh Technologique, Certification | 🟧 Orange |
+
+### Dépôts clés
+
+| Dépôt | Rôle | Statut |
+|-------|------|--------|
+| [ced-core](https://github.com/SwissYakoubiDev/ced-core) | Moteur bancaire Zéro Riba | ✅ v2.5.0-AUDITED |
+| [ced-master-index](https://github.com/PrettyhowQ/ced-master-index) | Index de navigation | 🔒 Privé |
+| [ced-halaltech](https://github.com/Club-Empreinte-Digitale/ced-halaltech) | Vitrine publique | 🟢 Public |
+| [CED Academy](https://github.com/PrettyhowQ/Formation-Dev-Club-Empreinte-Digitale) | Plateforme de formation | 🔒 Privé |
+| [ced-academy-js-fundamentals](https://github.com/PrettyhowQ/ced-academy-js-fundamentals) | Cours JS Éthique | 🔒 Privé |
+
+---
+
+## 🎨 Charte Couleur — Standard de Code
+
+La charte n'est pas décorative. C'est une signature éthique. Chaque ligne de code, chaque nom de dossier, chaque log la respecte.
+
+| Couleur | Hex | Domaine | Exemple |
+|---------|-----|---------|---------|
+| 🏳️ Beige | `#F5F5DC` | Éthique, Constitution, Niyyah | `# 🏳️ SECTION: Constitution` |
+| 🟩 Vert | `#2ECC40` | Finance, Zakat, Takaful | `# 🟩 SECTION: Calcul Zakat` |
+| 🟦 Bleu Marine | `#001f3f` | Infra, Core, DevOps, Sécurité | `# 🟦 SECTION: Config Infomaniak` |
+| 🟦 Turquoise | `#39CCCC` | Éducation, Communauté | `# 🟦 SECTION: Module Étudiant` |
+| 🟪 Violet | `#B10DC9` | IA, R&D, Innovation | `# 🟪 SECTION: Algorithme IA Éthique` |
+| 🟧 Orange | `#FF851B` | Formation, Transmission | `# 🟧 SECTION: Tutoriel` |
+| 🟥 Rouge | `#FF4136` | Légal, Urgence, Interdit | `# 🟥 SECTION: Interdit` |
+
+### Exemple appliqué
 
 ```python
 # 🟦 [INFRA] Configuration du serveur Infomaniak (Suisse) - Souveraineté
@@ -73,7 +78,7 @@ def connect_db():
 def calculate_zakat(amount):
     pass
 
-# 🟪 [IA] Filtre éthique Wasatiyyah (Super IARP Pro) - Sagesse
+# 🟪 [IA] Filtre éthique Wasatiyyah - Sagesse
 def ethical_filter(data):
     pass
 
@@ -81,13 +86,22 @@ def ethical_filter(data):
 def verify_token(token):
     pass
 
-📧 4. CONTACTS & EMAILS PRIORITAIRES
-Priorité	Rôle	Adresse Email
+📐 Principes non-négociables
+
+Zéro Riba · Zéro Gharar · Zéro Maysir
+Souveraineté : données à Genève, hébergement Infomaniak, zéro Cloud Act
+Wasatiyyah : sobriété dans chaque ligne, chaque octet, chaque couleur
+Amanah : la sécurité est un dépôt de confiance, pas une option
+📧 Contacts
+
+Priorité	Rôle	Email
 1	Direction & Stratégie	direction@ced-halaltech.ch
 2	Technique & Ops	swissyakoubidev.ch@ik.me
 3	Communauté & Support	support@clubempreintedigitale.com
-4	Personnel & Institute	yakoubi.yamina@ik.me
-🤲 Doua de Clôture
-"Seigneur, mets la Barakah dans cette organisation. Fais que chaque dossier rangé, chaque lien cliqué et chaque ligne de code respectant cette charte soit une lumière pour nous et pour la Oummah. Préserve-nous du chaos et accorde-nous la clarté du Juste Milieu. Amin."
+📄 Licence
 
-© 2026 CED HalalTech™ | Genève, Suisse | 100% Souverain (Infomaniak) Propulsé par l'éthique, hébergé en Suisse, dédié à la Oummah.
+Licence Éthique & Souveraine CED HalalTech™ — v1.0, Août 2026
+
+"Et le bien que vous préparez pour vos âmes, vous le trouverez auprès d'Allah." (Sourate 2:110)
+
+© 2026 CED HalalTech™ · Genève, Suisse · 100% Souverain
