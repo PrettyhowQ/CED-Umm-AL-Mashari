@@ -8,14 +8,14 @@ Racine Maîtresse de l'écosystème CED HalalTech™ 🇨🇭 Genève · 🕌 Wa
 
 ## 📋 Table des matières
 
-1. [Les 6 Piliers](#-les-6-piliers)
-2. [Démarrer](#-démarrer)
-3. [Écosystème — Les 5 Pôles](#-écosystème--les-5-pôles)
-4. [Dépôts clés](#️-dépôts-clés)
-5. [Charte Couleur Souveraine — 10 Pôles](#-charte-couleur-souveraine--10-pôles)
-6. [Principes non-négociables](#-principes-non-négociables)
-7. [Contacts](#-contacts)
-8. [Licence](#-licence)
+1. Les 6 Piliers
+2. Démarrer
+3. Écosystème — Les 5 Pôles
+4. Dépôts clés
+5. Charte Couleur Souveraine — 10 Pôles
+6. Principes non-négociables
+7. Contacts
+8. Licence
 
 ---
 
@@ -101,7 +101,7 @@ Zéro Riba · Zéro Gharar · Zéro Maysir
 Souveraineté : données à Genève, hébergement Infomaniak, zéro Cloud Act
 Wasatiyyah : sobriété dans chaque ligne, chaque octet, chaque couleur
 Amanah : la sécurité est un dépôt de confiance, pas une option
-📧 Contacts
+## 📧 Contacts
 
 Priorité	Rôle	Email
 1	Direction & Stratégie	direction@ced-halaltech.ch
