@@ -1,4 +1,3 @@
-Copier
 # 🏛️ CED-Umm-AL-Mashari
 
 Racine Maîtresse de l'écosystème CED HalalTech™ 🇨🇭 Genève · 🕌 Wasatiyyah (Juste Milieu) · 🔒 Souveraineté numérique
@@ -93,6 +92,9 @@ def ethical_filter(data):
 # 🟥 [SECURITE] Vérification des tokens (Ne pas modifier) - Protection
 def verify_token(token):
     pass
+    
+```
+
 📐 Principes non-négociables
 
 Zéro Riba · Zéro Gharar · Zéro Maysir
